@@ -1,0 +1,114 @@
+--aggregator mean --ckpt checkpoints/mean_meta_False_prof_False/best_model_epoch_19.pt
+2025-05-30 19:46:32,484 - __main__ - INFO - Test F1 @ 0.50: 0.6543
+2025-05-30 19:46:32,484 - __main__ - INFO - Test Precision @ 0.50: 0.7490
+2025-05-30 19:46:32,484 - __main__ - INFO - Test Recall @ 0.50: 0.5808
+Inference Results:
+best_threshold: 0.5000
+val_f1: 0.6024
+test_f1: 0.6543
+test_precision: 0.7490
+test_recall: 0.5808
+
+--aggregator max --ckpt checkpoints/max_meta_False_prof_False/best_auc_model_epoch_17.pt
+2025-05-31 13:21:32,101 - __main__ - INFO - Test F1 @ 0.30: 0.6667
+2025-05-31 13:21:32,101 - __main__ - INFO - Test Precision @ 0.30: 0.6913
+2025-05-31 13:21:32,101 - __main__ - INFO - Test Recall @ 0.30: 0.6437
+Inference Results:
+best_threshold: 0.3000
+val_f1: 0.6612
+test_f1: 0.6667
+test_precision: 0.6913
+test_recall: 0.6437
+
+--aggregator mean --ckpt checkpoints/attention_meta_False_prof_False/best_model_epoch_19.pt
+2025-05-30 19:53:39,379 - __main__ - INFO - Test F1 @ 0.30: 0.6866
+2025-05-30 19:53:39,380 - __main__ - INFO - Test Precision @ 0.30: 0.5872
+2025-05-30 19:53:39,380 - __main__ - INFO - Test Recall @ 0.30: 0.8263
+Inference Results:
+best_threshold: 0.3000
+val_f1: 0.6632
+test_f1: 0.6866
+test_precision: 0.5872
+test_recall: 0.8263
+
+--aggregator bilstm --ckpt checkpoints/bilstm_meta_False_prof_False/best_model_epoch_20.pt
+2025-05-30 23:57:23,641 - __main__ - INFO - Test F1 @ 0.30: 0.7068
+2025-05-30 23:57:23,641 - __main__ - INFO - Test Precision @ 0.30: 0.6279
+2025-05-30 23:57:23,641 - __main__ - INFO - Test Recall @ 0.30: 0.8084
+Inference Results:
+best_threshold: 0.3000
+val_f1: 0.6988
+test_f1: 0.7068
+test_precision: 0.6279
+test_recall: 0.8084
+
+--aggregator conv --ckpt checkpoints/conv_meta_False_prof_False/best_model_epoch_18.pt
+2025-05-29 12:47:43,386 - __main__ - INFO - Test F1 @ 0.40: 0.7088
+2025-05-29 12:47:43,386 - __main__ - INFO - Test Precision @ 0.40: 0.6548
+2025-05-29 12:47:43,386 - __main__ - INFO - Test Recall @ 0.40: 0.7725
+Inference Results:
+best_threshold: 0.4000
+val_f1: 0.7057
+test_f1: 0.7088
+test_precision: 0.6548
+test_recall: 0.7725
+
+--aggregator conv --use_meta --ckpt checkpoints/conv_meta_True_prof_False/best_model_epoch_6.pt
+2025-05-29 13:11:43,406 - __main__ - INFO - Test F1 @ 0.40: 0.7292
+2025-05-29 13:11:43,406 - __main__ - INFO - Test Precision @ 0.40: 0.7370
+2025-05-29 13:11:43,406 - __main__ - INFO - Test Recall @ 0.40: 0.7216
+Inference Results:
+best_threshold: 0.4000
+val_f1: 0.7015
+test_f1: 0.7292
+test_precision: 0.7370
+test_recall: 0.7216
+
+--aggregator conv --use_profile --ckpt checkpoints/old_conv_meta_False_prof_True/best_model_epoch_18.pt
+2025-05-29 14:41:43,603 - __main__ - INFO - Test F1 @ 0.20: 0.7069
+2025-05-29 14:41:43,603 - __main__ - INFO - Test Precision @ 0.20: 0.5840
+2025-05-29 14:41:43,603 - __main__ - INFO - Test Recall @ 0.20: 0.8952
+Inference Results:
+best_threshold: 0.2000
+val_f1: 0.6836
+test_f1: 0.7069
+test_precision: 0.5840
+test_recall: 0.8952
+
+
+--aggregator conv --use_profile --ckpt checkpoints/conv_meta_False_prof_True/best_f1_model_epoch_6.pt
+2025-05-30 14:47:39,092 - __main__ - INFO - Test F1 @ 0.50: 0.6959
+2025-05-30 14:47:39,092 - __main__ - INFO - Test Precision @ 0.50: 0.5861
+2025-05-30 14:47:39,092 - __main__ - INFO - Test Recall @ 0.50: 0.8563
+Inference Results:
+best_threshold: 0.5000
+val_f1: 0.6802
+test_f1: 0.6959
+test_precision: 0.5861
+test_recall: 0.8563
+
+
+--aggregator conv --use_profile --ckpt checkpoints/conv_meta_False_prof_True/best_auc_model_epoch_10.pt
+2025-05-30 14:54:40,817 - __main__ - INFO - Test F1 @ 0.30: 0.7314
+2025-05-30 14:54:40,817 - __main__ - INFO - Test Precision @ 0.30: 0.6658
+2025-05-30 14:54:40,817 - __main__ - INFO - Test Recall @ 0.30: 0.8114
+Inference Results:
+best_threshold: 0.3000
+val_f1: 0.6892
+test_f1: 0.7314
+test_precision: 0.6658
+test_recall: 0.8114
+
+
+--aggregator conv --use_profile --ckpt checkpoints/conv_meta_True_prof_True/best_auc_model_epoch_12.pt
+2025-05-30 19:33:12,573 - __main__ - INFO - Best validation threshold: 0.30 → F1: 0.7113
+Inference: 100%|██████████| 51/51 [02:56<00:00,  3.46s/it]
+2025-05-30 19:36:09,028 - __main__ - INFO - Test F1 @ 0.30: 0.7307
+2025-05-30 19:36:09,028 - __main__ - INFO - Test Precision @ 0.30: 0.7005
+2025-05-30 19:36:09,028 - __main__ - INFO - Test Recall @ 0.30: 0.7635
+Inference Results:
+best_threshold: 0.3000
+val_f1: 0.7113
+test_f1: 0.7307
+test_precision: 0.7005
+test_recall: 0.7635
